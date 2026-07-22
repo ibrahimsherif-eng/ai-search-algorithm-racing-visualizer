@@ -325,7 +325,7 @@ Potential directions not currently implemented in the codebase:
 
 ---
 
-## 👨‍💻 Author
+## 👤 Author
 
 **Ibrahim Sherif**
 Machine Learning Engineer
