@@ -331,7 +331,7 @@ Potential directions not currently implemented in the codebase:
 Machine Learning Engineer
 
 GitHub: [https://github.com/ibrahimsherif-eng](https://github.com/ibrahimsherif-eng)
-LinkedIn: _add your LinkedIn URL here_
+
 
 ---
 
